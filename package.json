@@ -1,0 +1,14 @@
+{
+  "name": "hm-drycleaners",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Homepage for HM Drycleaners, Lahore",
+  "scripts": {
+    "build": "esbuild src/scene.js --bundle --minify --format=iife --target=es2020 --outfile=site/js/scene.js",
+    "dev": "esbuild --servedir=site"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "ogl": "^1.0.11"
+  }
+}
